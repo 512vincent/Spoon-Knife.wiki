@@ -3,6 +3,6 @@
 This repo was created with GitHub,with the account octocat (The Octocat) in GitHub.
 ### [Cat with 8 Feet]
 ![Cat with eight feet, octocat's avatar](https://avatars2.githubusercontent.com/u/583231?s=400)
-# This is meant to help practice forking!
+# This repo is meant to help practice forking!
 ***
 - Ok
