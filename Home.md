@@ -6,4 +6,4 @@ This repo was created with GitHub,with the account octocat (The Octocat) in GitH
 
 ***
 - Ok
-·Great!
+- Great!
